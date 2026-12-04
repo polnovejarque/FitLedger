@@ -710,7 +710,7 @@ const Agenda = () => {
                         <form onSubmit={handleSaveEvent} className="space-y-4">
                             <div>
                                 <label className="text-xs text-zinc-400 mb-1 block">Título</label>
-                                <input name="title" defaultValue={editingEvent?.title} required placeholder="Ej: Clase Antigravity Básico" className="w-full bg-zinc-900 border border-zinc-800 rounded-lg p-3 text-white focus:border-emerald-500 outline-none" />
+                                <input name="title" defaultValue={editingEvent?.title} required placeholder="Ej: Entrenamiento Marta" className="w-full bg-zinc-900 border border-zinc-800 rounded-lg p-3 text-white focus:border-emerald-500 outline-none" />
                             </div>
                             
                             <div className="grid grid-cols-2 gap-4">
